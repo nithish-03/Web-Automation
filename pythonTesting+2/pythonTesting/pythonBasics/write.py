@@ -9,4 +9,5 @@ with open('test.txt', 'r') as reader:
         for line in reversed(content):
             writer.write(line)
 
+print("Hi")
 
